@@ -1,0 +1,24 @@
+{
+	networks: {
+		ethernet: {},
+		3g-data: {} | 4g-data: {}
+		wifi-ap: {} | wifi-client: {}
+	}
+	channels: {
+		voice-modem: {}
+		sip: {}
+	}
+}
+
+ethernet: {
+	static: {},
+	dhcp: true | false,
+	dns-servers: []
+}
+
+wifi-ap: {
+	ssid: String,
+	ip: String, // e.g. "192.168.12.1/24"
+	username: String,
+	password: String
+}
