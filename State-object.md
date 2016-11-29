@@ -2,11 +2,11 @@
 {
 	networks: {
 		ethernet: {},
-		3g-data: {} | 4g-data: {}
+		3g-data: {} | 4g-data: {},
 		wifi-ap: {} | wifi-client: {}
 	}
 	channels: {
-		voice-modem: {}
+		voice-modem: {},
 		sip: {}
 	}
 }
@@ -16,6 +16,20 @@ ethernet: {
 	static: {},
 	dhcp: true | false,
 	dns-servers: []
+}
+
+wifi-client: {
+	static: {},
+	dhcp: true | false,
+	dns-servers: [],
+	username: String,
+	password: String
+}
+
+static: {
+	ip: String,
+	mask: String,
+	gateway: String
 }
 
 wifi-ap: {
