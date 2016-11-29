@@ -10,7 +10,8 @@
 		sip: {}
 	}
 }
-
+```
+```
 ethernet: {
 	static: {},
 	dhcp: true | false,
