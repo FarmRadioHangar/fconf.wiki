@@ -1,3 +1,4 @@
+```
 {
 	networks: {
 		ethernet: {},
@@ -22,3 +23,4 @@ wifi-ap: {
 	username: String,
 	password: String
 }
+```
