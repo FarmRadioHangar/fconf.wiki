@@ -12,9 +12,9 @@ DNS=8.8.8.8
 * dhcp
 ```
 [Match]                                                                                                                                      
-Name=eth0 
+Name=eth0
 
-[Network]                                                                                                                                    
+[Network]
 DHCP=ipv4
 ```
 * combined (static + dhcp)
