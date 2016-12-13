@@ -15,7 +15,7 @@
 ethernet: {
 	static: {},
 	dhcp: true | false,
-	dns-servers: []
+	dns-servers: [] // optional if dhcp is true
 }
 
 wifi-client: {
@@ -27,8 +27,7 @@ wifi-client: {
 }
 
 static: {
-	ip: String,
-	mask: String,
+	ip: String, //  xxx.xxx.xxx.xxx/xx
 	gateway: String
 }
 
