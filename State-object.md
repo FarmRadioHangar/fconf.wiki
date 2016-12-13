@@ -28,7 +28,7 @@ wifi-client: {
 
 static: {
 	ip: String, //  xxx.xxx.xxx.xxx/xx
-	gateway: String
+	gateway: String // not used if dhcp is true
 }
 
 wifi-ap: {
