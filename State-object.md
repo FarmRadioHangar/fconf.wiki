@@ -32,9 +32,12 @@ static: {
 }
 
 wifi-ap: {
-	ssid: String,
 	ip: String, // e.g. "192.168.12.1/24"
-	username: String,
-	password: String
+	ssid: String,
+	password: String,
+        dhcp-server: { // optional
+            start: String, // e.g. "192.168.12.2", must be in the configured IP network pool
+            pool: Number // how many addresses in the dhcp pool
+        }        
 }
 ```
