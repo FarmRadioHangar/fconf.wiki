@@ -4,7 +4,7 @@
 Name=wlan0
 ...
 ```
-this has the same structure as wired.network
+this file has the same structure as [wired.network](https://github.com/FarmRadioHangar/fconf/wiki/ethernet-systemd-config-file)
 
 * /etc/wpa_supplicant/fconf.conf
 
