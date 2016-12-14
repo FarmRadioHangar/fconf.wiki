@@ -10,7 +10,7 @@ this file has the same structure as [wired.network](https://github.com/FarmRadio
 
 the last part of the file-name is formed from the interface name.
 
-this file is created by joining the line `ctrl_interface=/run/wpa_supplicant_fconf` and the output of command `/usr/bin/wpa_passphrase username password`
+this file is created by joining the line `ctrl_interface=/run/wpa_supplicant_fconf` and the output of command `/usr/bin/wpa_passphrase ssid password`
 
 * /etc/systemd/system/wpa_supplicant@wlan0.service
 
