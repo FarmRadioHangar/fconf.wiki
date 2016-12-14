@@ -1,3 +1,5 @@
+This file lives in /etc/systemd/network/wired.network
+
 * static
 
 ```
