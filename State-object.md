@@ -22,7 +22,7 @@ wifi-client: {
 	static: {},
 	dhcp: true | false,
 	dns-servers: [],
-	username: String,
+	ssid: String,
 	password: String
 }
 
