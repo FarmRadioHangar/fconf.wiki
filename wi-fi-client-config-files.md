@@ -16,21 +16,21 @@ symlink to → `/usr/lib/systemd/system/wpa_supplicant@.service` (this is create
 
 * /usr/lib/systemd/system/wpa_supplicant@.service
 ```
-[Unit]                                                                                                                                       
-Description=WPA supplicant daemon (interface-specific version)                                                                               
-Requires=sys-subsystem-net-devices-%i.device                                                                                                 
-After=sys-subsystem-net-devices-%i.device                                                                                                    
-Before=network.target                                                                                                                        
-Wants=network.target                                                                                                                         
-                                                                                                                                             
-# NetworkManager users will probably want the dbus version instead.                                                                          
-                                                                                                                                             
-[Service]                                                                                                                                    
-Type=simple                                                                                                                                  
-ExecStart=/usr/bin/wpa_supplicant -c/etc/wpa_supplicant/wpa_supplicant-%I.conf -i%I                                                          
-                                                                                                                                             
-[Install]                                                                                                                                    
-Alias=multi-user.target.wants/wpa_supplicant@%i.service           
+[Unit]
+Description=WPA supplicant daemon (interface-specific version)
+Requires=sys-subsystem-net-devices-%i.device
+After=sys-subsystem-net-devices-%i.device
+Before=network.target
+Wants=network.target
+
+# NetworkManager users will probably want the dbus version instead.
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/wpa_supplicant -c/etc/wpa_supplicant/wpa_supplicant-%I.conf -i%I
+
+[Install]
+Alias=multi-user.target.wants/wpa_supplicant@%i.service
 ```
 
 this file is provided by default in arch linux
