@@ -1,5 +1,12 @@
 ## config=filename
 create configuration in `/etc/systemd/network/fconf-4g.network`
+```
+[Match]
+Name=eth0
+
+[Network]
+DHCP=ipv4
+```
 
 ## enable
 ```
