@@ -1,5 +1,5 @@
 ## config=filename
-`cat filename > /etc/systemd/network/fconf-wired.network` # create configuration file
+create configuration in `/etc/systemd/network/fconf-wired-eth0.network`
 
 ## enable
 ```
@@ -11,8 +11,7 @@ systemctl restart systemd-networkd
 ip link set down dev eth0
 ```
 ## remove
-`rm /etc/systemd/network/fconf-wired.network` # remove configuration file 
 ```
+rm /etc/systemd/network/fconf-wired-eth0.network
 systemctl restart systemd-networkd
 ```
- 
