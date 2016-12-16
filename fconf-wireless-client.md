@@ -1,5 +1,5 @@
 ## config=filename
-create configuration in /etc/systemd/network/fconf-wireless.network
+create configuration in `/etc/systemd/network/fconf-wireless.network`
 ## enable
 ```
 systemctl start wpa_supplicant@wlan0
