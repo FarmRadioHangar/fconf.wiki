@@ -1,5 +1,5 @@
 ## config=filename
-create configuration in `/etc/systemd/network/fconf-wired-eth0.network`
+create configuration in `/etc/systemd/network/fconf-wired.network`
 
 ## enable
 ```
