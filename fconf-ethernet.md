@@ -12,6 +12,6 @@ ip link set down dev eth0
 ```
 ## remove
 ```
-rm /etc/systemd/network/fconf-wired-eth0.network
+rm /etc/systemd/network/fconf-wired.network
 systemctl restart systemd-networkd
 ```
