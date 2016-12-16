@@ -2,7 +2,7 @@
 create configuration in `/etc/systemd/network/fconf-4g.network`
 ```
 [Match]
-Name=eth0
+Name=eth1
 
 [Network]
 DHCP=ipv4
