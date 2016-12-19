@@ -13,6 +13,8 @@ systemctl stop wpa_supplicant@wlan0
 ```
 ## remove
 ```
+systemctl disable wpa_supplicant@wlan0
+systemctl stop wpa_supplicant@wlan0
 rm /etc/systemd/network/fconf-wireless.network
 systemctl restart systemd-networkd
 ```
