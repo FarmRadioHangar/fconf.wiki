@@ -2,7 +2,7 @@
 create configuration in `/etc/systemd/network/fconf-wireless.network`
 ## enable
 ```
-systemctl start wpa_supplicant@wlan0
+systemctl restart wpa_supplicant@wlan0
 systemctl enable wpa_supplicant@wlan0
 systemctl restart systemd-network
 ```
@@ -15,5 +15,6 @@ systemctl stop wpa_supplicant@wlan0
 assume `--disable`
 ```
 rm /etc/systemd/network/fconf-wireless.network
+rm /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
 systemctl restart systemd-networkd
 ```
