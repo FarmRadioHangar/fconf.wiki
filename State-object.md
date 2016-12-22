@@ -2,7 +2,7 @@
 {
     interfaces: {
         [name]: {
-            type: "ethernet" | "wi-fi" | "4g" | "3g",
+            type: "ethernet" | "wi-fi" | "4g" | "3g" | null, // system generated
             enabled: true | false,
             settings: {},
             state: {}
