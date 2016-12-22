@@ -2,7 +2,7 @@
 {
     networks: {
         ethernet: {},
-        3g-data: {} | 4g-data: {},
+        3g-data: {} | 4g-ndis: {},
         wifi-ap: {} | wifi-client: {}
     }
     channels: {
@@ -13,12 +13,14 @@
 ```
 ```
 ethernet: {
+    inerface: String; // "eth0"
     static: {},
     dhcp: true | false,
     dns-servers: [] // optional if dhcp is true
 }
 
 wifi-client: {
+    interface: String, // "wlan0"
     static: {},
     dhcp: true | false,
     dns-servers: [],
@@ -32,12 +34,12 @@ static: {
 }
 
 wifi-ap: {
-    ip: String, // e.g. "192.168.12.1/24"
-    ssid: String,
-    password: String,
-    dhcp-server: { // optional
-        start: String, // e.g. "192.168.12.2", must be in the configured IP network pool
-        pool: Number // how many addresses in the dhcp pool
-    }    
+    interface: String, // default: "wlan0", WIFI_IFACE
+    hidden: true | false, // default: false, HIDDEN
+    channel: Number, // default: "default", CHANNEL
+    ssid: String, // SSID
+    passphrase: String, // PASSPHRASE
+    gateway: String, // default: "192.168.12.1", GATEWAY
+    share_interface: String, // default: "", INTERNET_IFACE
 }
 ```
