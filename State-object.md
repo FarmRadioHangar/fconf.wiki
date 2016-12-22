@@ -40,6 +40,6 @@ wifi-ap: {
     ssid: String, // SSID
     passphrase: String, // PASSPHRASE
     gateway: String, // default: "192.168.12.1", GATEWAY
-    share_interface: String, // default: "", INTERNET_IFACE
+    share_interface: String, // default: "eth0", INTERNET_IFACE + SHARE_METHOD=nat/none
 }
 ```
