@@ -1,5 +1,18 @@
 ```
 {
+    interfaces: {
+        [name]: {
+            type: "ethernet" | "wi-fi" | "4g" | "3g",
+            enabled: true | false,
+            settings: {},
+            state: {}
+        } 
+    }
+}
+```
+
+```
+{
     networks: {
         ethernet: {},
         3g-data: {} | 4g-ndis: {},
