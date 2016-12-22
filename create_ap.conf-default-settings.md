@@ -1,6 +1,5 @@
 ```
-
-```CHANNEL=default
+CHANNEL=default
 GATEWAY=192.168.12.1
 WPA_VERSION=2
 ETC_HOSTS=0
@@ -27,3 +26,4 @@ INTERNET_IFACE=
 SSID=voxbox
 PASSPHRASE=voxbox99
 USE_PSK=0
+```
