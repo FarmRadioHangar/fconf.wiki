@@ -12,8 +12,8 @@
 }
 
 status: {
-    present: Boolean, // is the interface visible to the system
-    configured: Boolean, // is the interface configured fith fconf
+    exists: Boolean, // is the interface visible to the system
+    configured: Boolean, // is the interface configured with fconf
 }
 ```
 
@@ -32,7 +32,7 @@ status: {
 ```
 ```
 ethernet: {
-    inerface: String; // "eth0"
+    interface: String; // "eth0"
     static: {}, // required if DHCP is false
     dhcp: true | false,
     dns-servers: []
