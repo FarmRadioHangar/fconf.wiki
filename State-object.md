@@ -10,6 +10,11 @@
         } 
     }
 }
+
+status: {
+    present: Boolean, // is the interface visible to the system
+    configured: Boolean, // is the interface configured fith fconf
+}
 ```
 
 ```
