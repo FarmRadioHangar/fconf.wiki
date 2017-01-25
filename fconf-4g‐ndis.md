@@ -28,7 +28,7 @@ ip addr flush dev eth1
 rm /etc/systemd/network/fconf-4g-eth1.network
 systemctl restart systemd-networkd
 ```
-note: this flag can't be used together with **--disable**
+note: this flag can't be used together with **--config**
  
 ## --remove
 assume running --disable
