@@ -21,8 +21,9 @@ systemctl restart systemd-networkd
 ## --disable
 run:
 ```
-ip link set down dev eth1
+ip addr flush dev eth1
 rm /etc/systemd/network/fconf-4g-eth1.network
+systemctl restart systemd-networkd
 ```
 ## --remove
 assume running --disable
