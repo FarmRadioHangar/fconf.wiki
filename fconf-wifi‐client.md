@@ -1,4 +1,4 @@
-**This command is used to configure Wi-Fi client via wpa_supplicant**
+**This command is used to configure Wi-Fi client for WPA via wpa_supplicant**
 
 Description of the actions executed by specifying flags (if interface name is wlan0):
 
