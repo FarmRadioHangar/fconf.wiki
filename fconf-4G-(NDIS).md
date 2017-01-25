@@ -16,9 +16,10 @@ systemctl restart systemd-networkd
 ## disable
 ```
 ip link set down dev eth1
+rm /etc/systemd/network/fconf-4g-eth1.network
 ```
 ## remove
 ```
-rm /etc/systemd/network/fconf-4g.network
+rm /etc/fconf/4g-ndis@eth1.network
 systemctl restart systemd-networkd
 ```
