@@ -1,4 +1,10 @@
+**This command is used to configure Wi-Fi client via wpa_supplicant**
+
+Description of the actions executed by specifying flags (if interface name is wlan0):
+
 ## --config=filename.json
+create state file in `/etc/fconf/wifi-client@wlan0.json`
+
 ## --enable
 create configuration in `/etc/systemd/network/fconf-wireless-wlan0.network`
 
