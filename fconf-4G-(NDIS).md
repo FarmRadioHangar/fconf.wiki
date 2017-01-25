@@ -12,6 +12,7 @@ DHCP=ipv4
 
 ## --enable
 create configuration in `/etc/systemd/network/fconf-4g-eth1.network`
+
 run:
 ```
 ip link set up dev eth1
@@ -25,6 +26,7 @@ rm /etc/systemd/network/fconf-4g-eth1.network
 ```
 ## --remove
 assume running --disable
+
 run:
 ```
 systemctl restart systemd-networkd
