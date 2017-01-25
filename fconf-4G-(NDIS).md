@@ -1,6 +1,6 @@
 If interface name is eth1:
 
-## config=filename
+## --config=filename
 create state file in `/etc/fconf/4g-ndis@eth1.json`
 ```
 [Match]
@@ -10,18 +10,17 @@ Name=eth1
 DHCP=ipv4
 ```
 
-## enable
+## --enable
 create configuration in `/etc/systemd/network/fconf-4g-eth1.network`
 ```
 systemctl restart systemd-networkd
 ```
-## disable
+## --disable
 ```
 ip link set down dev eth1
 rm /etc/systemd/network/fconf-4g-eth1.network
-systemctl restart systemd-networkd
 ```
-## remove
+## --remove
 assume --disable
 ```
 rm /etc/fconf/4g-ndis@eth1.json
