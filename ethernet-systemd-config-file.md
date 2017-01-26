@@ -1,4 +1,4 @@
-This file lives in `/etc/systemd/network/fconf-wired.network`
+This file lives in `/etc/systemd/network/fconf-wired-{{Interface}}.network` where `Interface` can be `eth0` etc
 
 * static
 
