@@ -22,4 +22,5 @@ systemctl stop create_ap
 systemctl disable create_ap
 rm /etc/create_ap.conf
 ip addr flush {{Interface}}
+rm /etc/fconf/access-point@{{Intreface}}.json
 ```
