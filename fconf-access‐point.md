@@ -16,3 +16,10 @@ systemctl disable create_ap
 ```
 
 ## --remove
+run:
+```
+systemctl stop create_ap
+systemctl disable create_ap
+rm /etc/create_ap.conf
+ip addr flush {{Interface}}
+```
