@@ -2,5 +2,11 @@
 generates  `/etc/create_ap-{{Interface}}.conf` file where `Interface` is the access point interface. This file is used by [create_ap](https://github.com/oblique/create_ap) tool to setup access point.
 
 ## --enable
+run:
+```
+systemctl start create_ap
+systemctl enable create_ap
+```
+
 ## --disable
 ## --remove
