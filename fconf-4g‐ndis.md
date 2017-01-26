@@ -16,6 +16,8 @@ Name=eth1
 DHCP=ipv4
 ```
 
+__note__: You can combine this flag with `--config`, which will configure the network then enable it.
+
 run:
 ```
 ip link set up dev eth1
