@@ -9,4 +9,10 @@ systemctl enable create_ap
 ```
 
 ## --disable
+run:
+```
+systemctl stop create_ap
+systemctl disable create_ap
+```
+
 ## --remove
