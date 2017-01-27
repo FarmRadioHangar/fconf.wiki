@@ -57,6 +57,6 @@ assume running **--disable**
 
 run:
 ```
-rm /etc/fconf/3g-ras@{IMEI}.conf
+rm /etc/fconf/3g-ras@{IMEI}.json
 rm /etc/fconf-wvdial.conf
 ```
