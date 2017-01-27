@@ -1,8 +1,19 @@
 **This command is used to configure 3G modem via RAS interface**
 
 ## --config=filename.json
+create `/etc/fconf/3g-ras@{IMEI}`
 
-create /etc/wvdial.conf 
+```
+{
+    "apn": "internet",
+    "dial": "*99#",
+    "username": null,
+    "password": null,
+    "defaultGateway": false
+}
+```
+
+create `/etc/fconf-wvdial.conf` 
 ```
 [Dialer Defaults]
 Init2 = ATQ0 V1 E1 S0=0 &C1 &D2
@@ -23,3 +34,27 @@ Init3 = AT+CGDCONT=1,"IP","internet"
 Stupid Mode = 1
 ```
 
+## --enable
+
+run:
+```
+systemctl start wvdial
+systemctl enable wvdial
+```
+
+## --disable
+
+run:
+```
+systemctl stop wvdial
+systemctl disable wvdial
+```
+
+## --remove
+assume running **--disable**
+
+run:
+```
+rm /etc/fconf/3g-ras@{IMEI}.conf
+rm /etc/fconf-wvdial.conf
+```
