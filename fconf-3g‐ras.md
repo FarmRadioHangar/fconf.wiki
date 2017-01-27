@@ -5,6 +5,7 @@ create `/etc/fconf/3g-ras@{IMEI}`
 
 ```
 {
+    "imsi": "64524524524524352"
     "apn": "internet",
     "dial": "*99#",
     "username": null,
@@ -19,7 +20,7 @@ create `/etc/fconf-wvdial.conf`
 Init2 = ATQ0 V1 E1 S0=0 &C1 &D2
 Modem Type = USB Modem
 ; Phone = <Target Phone Number>
-Phone = *99#
+Phone = {dial}
 ISDN = 0
 ; Username = <Your Login Name>, 0 if not specified
 Username = 0
@@ -27,10 +28,10 @@ Username = 0
 Password = 0
 Init1 = ATZ
 ; modem command port (by IMSI)
-Modem = /dev/640050941328957.imsi
+Modem = /dev/{imsi}.imsi
 Baud = 115200
 ; set APN
-Init3 = AT+CGDCONT=1,"IP","internet"
+Init3 = AT+CGDCONT=1,"IP","{apn}"
 Stupid Mode = 1
 ```
 
