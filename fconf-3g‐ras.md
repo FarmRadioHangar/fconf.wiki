@@ -5,7 +5,8 @@ create `/etc/fconf/3g-ras@{IMEI}`
 
 ```
 {
-    "imsi": "64524524524524352"
+    "imei": "3599812730120939",
+    "imsi": "6452452452452435",
     "apn": "internet",
     "dial": "*99#",
     "username": null,
