@@ -38,7 +38,7 @@ Stupid Mode = 1
 
 run:
 ```
-systemctl start wvdial
+systemctl restart wvdial
 systemctl enable wvdial
 ```
 
