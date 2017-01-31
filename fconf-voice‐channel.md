@@ -1,4 +1,4 @@
-state file: voice-channel@{IMEI}.json
+state file: `voice-channel@{IMEI}.json`
 ```
 "enabled": true,
 "config": {
