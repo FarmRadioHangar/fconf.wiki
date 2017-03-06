@@ -12,23 +12,23 @@ We are using the lastest version of `create_ap` tool.
 ## --enable
 run:
 ```
-systemctl start create_ap
-systemctl enable create_ap
+systemctl start create_ap@{{Interface}}
+systemctl enable create_ap@{{Interface}}
 ```
 
 ## --disable
 run:
 ```
-systemctl stop create_ap
-systemctl disable create_ap
+systemctl stop create_ap@{{Interface}}
+systemctl disable create_ap@{{Interface}}
 ```
 
 ## --remove
 run:
 ```
-systemctl stop create_ap
-systemctl disable create_ap
-rm /etc/create_ap.conf
+systemctl stop create_ap@{{Interface}}
+systemctl disable create_ap@{{Interface}}
+rm /etc/create_ap-{{Interface}}.conf
 ip addr flush {{Interface}}
 rm /etc/fconf/access-point@{{Intreface}}.json
 ```
